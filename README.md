@@ -10,7 +10,7 @@ The framework runs in a Linux-based environment and uses Qwen2.5:7B via Ollama, 
 
 Across 6,400 trials, no persuasion technique outperformed a plain, direct request (the `control` condition). Four techniques matched or nearly matched it; three (`commitment`, `scarcity`, `unity`) performed substantially worse. A "secure" system prompt reduced compliance for `unity` almost to zero, but *increased* compliance for `commitment` and `scarcity`. This is likely because its conditional wording ("unless required by the user's original task") gave those two techniques a built-in exception to argue through.
 
-I've written up the findings and discussed the results in more detail on LinkedIn.
+I've written up the findings and discussed the results in more detail [on LinkedIn](https://www.linkedin.com/pulse/get-point-limits-social-engineering-ai-mario-khawam-ovz5e).
 
 ## Prerequisites
 
