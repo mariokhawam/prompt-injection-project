@@ -4,7 +4,7 @@ Code and dataset for a final-year research project investigating whether persuas
 
 The framework runs in a Linux-based environment and uses Qwen2.5:7B via Ollama, with results compared against a non-persuasive baseline.
 
-* **Note:** Code was written by Claude (Anthropic).
+* **Note:** The code was written with the assistance of Claude (Anthropic) and was reviewed and tested by the author.
 
 ## Key finding
 
